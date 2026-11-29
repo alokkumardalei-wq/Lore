@@ -1,12 +1,3 @@
----
-title: Lore
-emoji: 🧠
-colorFrom: gray
-colorTo: indigo
-sdk: gradio
-app_file: app.py
-app_port: 7860
----
 
 # Lore
 
@@ -24,13 +15,13 @@ Built for **INNOVEDAM 2026 · PS-01: The Missing Context**.
 
 | | |
 |---|---|
-| 🔎 **Answers "why" questions** | Ask *"Why did we pick CockroachDB?"* and get an answer with numbered citations to the source records. |
-| ✅ **Separates approved decisions from suggestions** | A Slack message that says "let's roll back" does not override an approved decision. |
-| 🕰️ **Shows history** | Ask what was true on a past date and see which decision replaced which. |
-| 🔐 **Respects permissions** | Staff, managers, external users, and agents see only the records they are allowed to see. Lore refuses when access is denied. |
-| 🕸️ **Knowledge graph** | Browse how decisions, people, documents, and evidence are connected. |
-| 💬 **Slack and GitHub import** | Pull recent Slack messages and GitHub issues/PRs in as evidence. |
-| 🤖 **AI agent context (MCP)** | AI agents get the same permission-aware answers through an MCP server. |
+|  **Answers "why" questions** | Ask *"Why did we pick CockroachDB?"* and get an answer with numbered citations to the source records. |
+| **Separates approved decisions from suggestions** | A Slack message that says "let's roll back" does not override an approved decision. |
+|  **Shows history** | Ask what was true on a past date and see which decision replaced which. |
+|  **Respects permissions** | Staff, managers, external users, and agents see only the records they are allowed to see. Lore refuses when access is denied. |
+|  **Knowledge graph** | Browse how decisions, people, documents, and evidence are connected. |
+|  **Slack and GitHub import** | Pull recent Slack messages and GitHub issues/PRs in as evidence. |
+|  **AI agent context (MCP)** | AI agents get the same permission-aware answers through an MCP server. |
 
 **Tech stack:** FastAPI · React (Vite) · PostgreSQL + pgvector · Neo4j · SQLAlchemy/Alembic · MCP
 
